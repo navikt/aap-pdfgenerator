@@ -1,4 +1,4 @@
-FROM ghcr.io/navikt/pdfgenrs:1.0.59
+FROM ghcr.io/navikt/pdfgenrs:1.0.62
 
 ENV RUST_LOG=trace
 
